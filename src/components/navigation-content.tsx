@@ -168,8 +168,17 @@ export function NavigationContent({ navigationData, siteData }: NavigationConten
                 </Button>
               </Link>
               <ModeToggle />
+              <Link href="/auth/signin" aria-label="登录">
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  className="hover:bg-accent hover:text-accent-foreground"
+                >
+                  登录
+                </Button>
+              </Link>
               <Link
-                href="https://github.com/tianyaxiang/NavSphere"
+                href="https://github.com/renhanxu/NavSphere"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="访问 GitHub 仓库"
