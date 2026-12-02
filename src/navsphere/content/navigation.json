@@ -17,104 +17,104 @@
     {
       "id": "1",
       "title": "学习",
-      "icon": "Folder",
+      "icon": "GraduationCap",
       "items": [
         {
           "id": "1_1",
           "title": "PTA | 程序设计类实验辅助教学平台",
           "href": "https://pintia.cn/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pintia.cn",
           "enabled": true
         },
         {
           "id": "1_2",
           "title": "雨课堂网页版-登录",
           "href": "https://www.yuketang.cn/web",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.yuketang.cn",
           "enabled": true
         },
         {
           "id": "1_3",
           "title": "智慧树网",
           "href": "https://www.zhihuishu.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.zhihuishu.com",
           "enabled": true
         },
         {
           "id": "1_4",
           "title": "超星学习通",
           "href": "https://passport2.chaoxing.com/login?fid=12&refer=http%3A%2F%2Fi.chaoxing.com%2Fbase%3Ft%3D1731211220998&space=2",
-          "icon": "",
+          "icon": "https://icon.horse/icon/passport2.chaoxing.com",
           "enabled": true
         },
         {
           "id": "1_5",
           "title": "学银在线",
           "href": "https://xueyinonline.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/xueyinonline.com",
           "enabled": true
         },
         {
           "id": "1_6",
           "title": "浙江省高等学校在线开放课程共享平台",
           "href": "https://www.zjooc.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.zjooc.cn",
           "enabled": true
         },
         {
           "id": "1_7",
           "title": "中国大学MOOC_优质在线课程学习平台",
           "href": "https://www.icourse163.org/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.icourse163.org",
           "enabled": true
         },
         {
           "id": "1_8",
           "title": "首页 - 洛谷 | 计算机科学教育新生态",
           "href": "https://www.luogu.com.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.luogu.com.cn",
           "enabled": true
         },
         {
           "id": "1_9",
           "title": "w3school 在线教程",
           "href": "https://www.w3school.com.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.w3school.com.cn",
           "enabled": true
         },
         {
           "id": "1_10",
           "title": "百科学习资料",
           "href": "https://flowus.cn/share/b1acec7f-bc78-4d09-9aa3-e1c809cb54ad",
-          "icon": "",
+          "icon": "https://icon.horse/icon/flowus.cn",
           "enabled": true
         },
         {
           "id": "1_11",
           "title": "直播学习",
           "href": "https://huiyi.enetedu.com/LiveWacth/index",
-          "icon": "",
+          "icon": "https://icon.horse/icon/huiyi.enetedu.com",
           "enabled": true
         },
         {
           "id": "1_12",
           "title": "Z-Library – 世界上最大的电子图书馆。自由访问知识和文化。",
           "href": "https://zh.mex101.ru/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/zh.mex101.ru",
           "enabled": true
         },
         {
           "id": "1_13",
           "title": "头歌实践教学平台",
           "href": "https://www.educoder.net/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.educoder.net",
           "enabled": true
         },
         {
           "id": "1_14",
           "title": "微助教PC端交作业",
           "href": "https://teachermate.com.cn/pc-ssr/student/homework",
-          "icon": "",
+          "icon": "https://icon.horse/icon/teachermate.com.cn",
           "enabled": true
         }
       ]
@@ -122,7 +122,7 @@
     {
       "id": "2",
       "title": "小工具",
-      "icon": "Folder",
+      "icon": "Wrench",
       "items": [
         {
           "id": "2_1",
@@ -135,119 +135,119 @@
           "id": "2_2",
           "title": "微信文件传输助手网页版",
           "href": "https://filehelper.weixin.qq.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/filehelper.weixin.qq.com",
           "enabled": true
         },
         {
           "id": "2_3",
           "title": "speedtest.net/zh-Hans",
           "href": "https://www.speedtest.net/zh-Hans",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.speedtest.net",
           "enabled": true
         },
         {
           "id": "2_4",
           "title": "GitHub",
           "href": "https://github.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/github.com",
           "enabled": true
         },
         {
           "id": "2_5",
           "title": "联通云智手机",
           "href": "https://xygame.wo-adv.cn/cloudphone/#/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/xygame.wo-adv.cn",
           "enabled": true
         },
         {
           "id": "2_6",
           "title": "CSDN_专业开发者社区_已接入DeepSeek R1-0528版本",
           "href": "https://www.csdn.net/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.csdn.net",
           "enabled": true
         },
         {
           "id": "2_7",
           "title": "流量消失器",
           "href": "https://shua.leyz.top/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/shua.leyz.top",
           "enabled": true
         },
         {
           "id": "2_8",
           "title": "Receive SMS Online for OTP | Temporary Phone Numbers from 180+ Countries",
           "href": "https://hero-sms.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/hero-sms.com",
           "enabled": true
         },
         {
           "id": "2_9",
           "title": "AIGC免费论文检测 | AIGC智能降重服务 - PaperYY免费论文查重",
           "href": "https://www.paperyy.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.paperyy.com",
           "enabled": true
         },
         {
           "id": "2_10",
           "title": "InfinityFree",
           "href": "https://dash.infinityfree.com/accounts",
-          "icon": "",
+          "icon": "https://icon.horse/icon/dash.infinityfree.com",
           "enabled": true
         },
         {
           "id": "2_11",
           "title": "DNSHE | 永久免费的域名注册与 DNS 解析服务",
           "href": "https://www.dnshe.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.dnshe.com",
           "enabled": true
         },
         {
           "id": "2_12",
           "title": "免费电影发布页 6NG.CC 牢记",
           "href": "https://jg24a7st11d7rf.xingqier3264.sbs/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/jg24a7st11d7rf.xingqier3264.sbs",
           "enabled": true
         },
         {
           "id": "2_13",
           "title": "hellotik.app/zh",
           "href": "https://www.hellotik.app/zh",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.hellotik.app",
           "enabled": true
         },
         {
           "id": "2_14",
           "title": "Sealos - 企业级智能云操作系统【官网】",
           "href": "https://sealos.run/?s=%E9%A6%96%E9%A1%B5",
-          "icon": "",
+          "icon": "https://icon.horse/icon/sealos.run",
           "enabled": true
         },
         {
           "id": "2_15",
           "title": "绘图工具",
           "href": "https://app.diagrams.net/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/app.diagrams.net",
           "enabled": true
         },
         {
           "id": "2_16",
           "title": "台风（中国天气网）",
           "href": "https://e.weather.com.cn/typhoon_m/index.html",
-          "icon": "",
+          "icon": "https://icon.horse/icon/e.weather.com.cn",
           "enabled": true
         },
         {
           "id": "2_17",
           "title": "box by Simular | Your agent&#39;s computer, out of the box",
           "href": "https://box.simular.ai/box/cb-ef2806e0c3ab",
-          "icon": "",
+          "icon": "https://icon.horse/icon/box.simular.ai",
           "enabled": true
         },
         {
           "id": "2_18",
           "title": "SQL Editor | zhinengzhongduan | my-app | Supabase",
           "href": "https://supabase.com/dashboard/project/xyajzhbglovgpgfkemip/sql/new",
-          "icon": "",
+          "icon": "https://icon.horse/icon/supabase.com",
           "enabled": true
         }
       ]
@@ -255,83 +255,83 @@
     {
       "id": "3",
       "title": "云盘",
-      "icon": "Folder",
+      "icon": "HardDrive",
       "items": [
         {
           "id": "3_1",
           "title": "蓝奏云盘",
           "href": "https://pc.woozooo.com/account.php?action=login&ref=/mydisk.php",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pc.woozooo.com",
           "enabled": true
         },
         {
           "id": "3_2",
           "title": "文叔叔 - 传文件，找文叔叔（大文件、永不限速）",
           "href": "https://www.wenshushu.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.wenshushu.cn",
           "enabled": true
         },
         {
           "id": "3_3",
           "title": "百度网盘-免费云盘丨文件共享软件丨超大容量丨存储安全",
           "href": "https://pan.baidu.com/login?redirecturl=https%3A%2F%2Fpan.baidu.com%2Fdisk%2Fmain%3Ffrom%3D1026962h%23%2Findex",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pan.baidu.com",
           "enabled": true
         },
         {
           "id": "3_4",
           "title": "【夸克网盘】夸克网盘PC网页版端入口",
           "href": "https://pan.quark.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pan.quark.cn",
           "enabled": true
         },
         {
           "id": "3_5",
           "title": "阿里云盘 - 你的数字世界·阿里巴巴集团出品",
           "href": "https://www.alipan.com/sign/in?spm=aliyundrive.index.0.0.7db16f60qbg1TM",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.alipan.com",
           "enabled": true
         },
         {
           "id": "3_6",
           "title": "迅雷云盘",
           "href": "https://pan.xunlei.com/login",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pan.xunlei.com",
           "enabled": true
         },
         {
           "id": "3_7",
           "title": "Google 云端硬盘",
           "href": "https://drive.google.com/drive/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/drive.google.com",
           "enabled": true
         },
         {
           "id": "3_8",
           "title": "联通云盘-开启美好时光|不限速",
           "href": "https://pan.wo.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pan.wo.cn",
           "enabled": true
         },
         {
           "id": "3_9",
           "title": "123云盘",
           "href": "https://www.123pan.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.123pan.com",
           "enabled": true
         },
         {
           "id": "3_10",
           "title": "云盘影视",
           "href": "https://flowus.cn/share/65d7ef83-0ac1-4dfd-b77a-81c1ea3563d7?code=M9566M",
-          "icon": "",
+          "icon": "https://icon.horse/icon/flowus.cn",
           "enabled": true
         },
         {
           "id": "3_11",
           "title": "站点网盘 · 云栖网盘",
           "href": "https://pan.zxxu.cn/index.php?view=files&drive=site",
-          "icon": "",
+          "icon": "https://icon.horse/icon/pan.zxxu.cn",
           "enabled": true
         }
       ]
@@ -339,27 +339,27 @@
     {
       "id": "4",
       "title": "ZCMU",
-      "icon": "Folder",
+      "icon": "School",
       "items": [
         {
           "id": "4_1",
           "title": "浙江中医药大学",
           "href": "https://www.zcmu.edu.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.zcmu.edu.cn",
           "enabled": true
         },
         {
           "id": "4_2",
           "title": "浙江中医药大学教务处",
           "href": "https://jwc.zcmu.edu.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/jwc.zcmu.edu.cn",
           "enabled": true
         },
         {
           "id": "4_3",
           "title": "浙江中医药大学上网实名认证",
           "href": "https://auth.zcmu.edu.cn/srun_portal_success_mobile?ac_id=8&theme=pro",
-          "icon": "",
+          "icon": "https://icon.horse/icon/auth.zcmu.edu.cn",
           "enabled": true
         },
         {
@@ -373,28 +373,28 @@
           "id": "4_5",
           "title": "OJ",
           "href": "https://acm.zcmu.edu.cn/JudgeOnline/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/acm.zcmu.edu.cn",
           "enabled": true
         },
         {
           "id": "4_6",
           "title": "豆爸的资源",
           "href": "https://doba.zcmu.edu.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/doba.zcmu.edu.cn",
           "enabled": true
         },
         {
           "id": "4_7",
           "title": "正版软件管理与服务平台(浙江中医药大学)",
           "href": "http://ms-zcmu-edu-cn-s.atrust.zcmu.edu.cn:8118/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/ms-zcmu-edu-cn-s.atrust.zcmu.edu.cn",
           "enabled": true
         },
         {
           "id": "4_8",
           "title": "浙江中医药大学云课堂",
           "href": "https://live.zcmu.edu.cn/#/login?redirect=%2F",
-          "icon": "",
+          "icon": "https://icon.horse/icon/live.zcmu.edu.cn",
           "enabled": true
         },
         {
@@ -408,7 +408,7 @@
           "id": "4_10",
           "title": "虚拟仿真实验教学平台",
           "href": "https://xnfzjx.zcmu.edu.cn/mengoo/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/xnfzjx.zcmu.edu.cn",
           "enabled": true
         }
       ]
@@ -416,27 +416,27 @@
     {
       "id": "5",
       "title": "邮箱",
-      "icon": "Folder",
+      "icon": "Mail",
       "items": [
         {
           "id": "5_1",
           "title": "163网易免费邮-你的专业电子邮局",
           "href": "https://mail.163.com/#module=welcome.WelcomeModule%7C%7B%7D",
-          "icon": "",
+          "icon": "https://icon.horse/icon/mail.163.com",
           "enabled": true
         },
         {
           "id": "5_2",
           "title": "Google-Gmail",
           "href": "https://mail.google.com/mail/u/0/#inbox",
-          "icon": "",
+          "icon": "https://icon.horse/icon/mail.google.com",
           "enabled": true
         },
         {
           "id": "5_3",
           "title": "zcmu.edu.cn - 邮箱用户登录",
           "href": "https://mail.zcmu.edu.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/mail.zcmu.edu.cn",
           "enabled": true
         }
       ]
@@ -444,76 +444,76 @@
     {
       "id": "6",
       "title": "AI",
-      "icon": "Folder",
+      "icon": "Brain",
       "items": [
         {
           "id": "6_1",
           "title": "Google Gemini",
           "href": "https://gemini.google.com/app?utm_source=chrome_omnibox&utm_medium=owned&utm_campaign=gemini_shortcut",
-          "icon": "",
+          "icon": "https://icon.horse/icon/gemini.google.com",
           "enabled": true
         },
         {
           "id": "6_2",
           "title": "腾讯元宝 - 轻松工作 多点生活",
           "href": "https://yuanbao.tencent.com/chat/naQivTmsDa",
-          "icon": "",
+          "icon": "https://icon.horse/icon/yuanbao.tencent.com",
           "enabled": true
         },
         {
           "id": "6_3",
           "title": "DeepSeek - 探索未至之境",
           "href": "https://chat.deepseek.com/sign_in",
-          "icon": "",
+          "icon": "https://icon.horse/icon/chat.deepseek.com",
           "enabled": true
         },
         {
           "id": "6_4",
           "title": "Kimi - 更强大的 AI 助手",
           "href": "https://www.kimi.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.kimi.com",
           "enabled": true
         },
         {
           "id": "6_5",
           "title": "通义 - 你的超级个人助理",
           "href": "https://www.tongyi.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.tongyi.com",
           "enabled": true
         },
         {
           "id": "6_6",
           "title": "ChatGPT",
           "href": "https://chatgpt.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/chatgpt.com",
           "enabled": true
         },
         {
           "id": "6_7",
           "title": "克劳德",
           "href": "https://claude.ai/new",
-          "icon": "",
+          "icon": "https://icon.horse/icon/claude.ai",
           "enabled": true
         },
         {
           "id": "6_8",
           "title": "豆包 - 字节跳动旗下 AI 智能助手",
           "href": "https://www.doubao.com/chat/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.doubao.com",
           "enabled": true
         },
         {
           "id": "6_9",
           "title": "智谱清言",
           "href": "https://chatglm.cn/main/alltoolsdetail?lang=zh",
-          "icon": "",
+          "icon": "https://icon.horse/icon/chatglm.cn",
           "enabled": true
         },
         {
           "id": "6_10",
           "title": "秘塔AI搜索",
           "href": "https://metaso.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/metaso.cn",
           "enabled": true
         }
       ]
@@ -521,118 +521,118 @@
     {
       "id": "7",
       "title": "AI开放平台",
-      "icon": "Folder",
+      "icon": "Sparkles",
       "items": [
         {
           "id": "7_1",
           "title": "仪表盘 - 有米中转站",
           "href": "https://youmisub.cloud/dashboard",
-          "icon": "",
+          "icon": "https://icon.horse/icon/youmisub.cloud",
           "enabled": true
         },
         {
           "id": "7_2",
           "title": "硅基流动 SiliconFlow - 致力于成为全球领先的 AI 能力提供商",
           "href": "https://cloud.siliconflow.cn/me/models",
-          "icon": "",
+          "icon": "https://icon.horse/icon/cloud.siliconflow.cn",
           "enabled": true
         },
         {
           "id": "7_3",
           "title": "RelayCloud AI - AI API 平台",
           "href": "https://relaycloud.uk/dashboard",
-          "icon": "",
+          "icon": "https://icon.horse/icon/relaycloud.uk",
           "enabled": true
         },
         {
           "id": "7_4",
           "title": "Zooywoo~",
           "href": "https://api.zoowyoo.dpdns.org/dashboard/overview",
-          "icon": "",
+          "icon": "https://icon.horse/icon/api.zoowyoo.dpdns.org",
           "enabled": true
         },
         {
           "id": "7_5",
           "title": "星辰大王中转站",
           "href": "https://api.xcdw.us/console",
-          "icon": "",
+          "icon": "https://icon.horse/icon/api.xcdw.us",
           "enabled": true
         },
         {
           "id": "7_6",
           "title": "DeepSeek 开放平台",
           "href": "https://platform.deepseek.com/usage",
-          "icon": "",
+          "icon": "https://icon.horse/icon/platform.deepseek.com",
           "enabled": true
         },
         {
           "id": "7_7",
           "title": "智谱AI开放平台",
           "href": "https://bigmodel.cn/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/bigmodel.cn",
           "enabled": true
         },
         {
           "id": "7_8",
           "title": "Nvidia",
           "href": "https://org.ngc.nvidia.com/account/api-key",
-          "icon": "",
+          "icon": "https://icon.horse/icon/org.ngc.nvidia.com",
           "enabled": true
         },
         {
           "id": "7_9",
           "title": "Agnes",
           "href": "https://platform.agnes-ai.com/settings/apiKeys",
-          "icon": "",
+          "icon": "https://icon.horse/icon/platform.agnes-ai.com",
           "enabled": true
         },
         {
           "id": "7_10",
           "title": "SenseNova · Multimodal AI Model Platform",
           "href": "https://platform.sensenova.ai/console/keys",
-          "icon": "",
+          "icon": "https://icon.horse/icon/platform.sensenova.ai",
           "enabled": true
         },
         {
           "id": "7_11",
           "title": "Releases · tashfeenahmed/freellmapi",
           "href": "https://github.com/tashfeenahmed/freellmapi/releases",
-          "icon": "",
+          "icon": "https://icon.horse/icon/github.com",
           "enabled": true
         },
         {
           "id": "7_12",
           "title": "AQUA — 免费 AI API 网关 · ACU 工程系列",
           "href": "https://acu.ltzy.top/home#/models",
-          "icon": "",
+          "icon": "https://icon.horse/icon/acu.ltzy.top",
           "enabled": true
         },
         {
           "id": "7_13",
           "title": "Atria Dawn Preview — 模型 API",
           "href": "https://api.atria-asi.ai/console",
-          "icon": "",
+          "icon": "https://icon.horse/icon/api.atria-asi.ai",
           "enabled": true
         },
         {
           "id": "7_14",
           "title": "Zed — Your last next editor",
           "href": "https://zed.dev/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/zed.dev",
           "enabled": true
         },
         {
           "id": "7_15",
           "title": "API Keys-开发者工作台-API管理与控制台-千问AI平台",
           "href": "https://platform.qianwenai.com/home/api-keys",
-          "icon": "",
+          "icon": "https://icon.horse/icon/platform.qianwenai.com",
           "enabled": true
         },
         {
           "id": "7_16",
           "title": "天翼AI开放平台",
           "href": "https://console.teleai.com.cn/model-service-web/system-management/api-key",
-          "icon": "",
+          "icon": "https://icon.horse/icon/console.teleai.com.cn",
           "enabled": true
         }
       ]
@@ -640,20 +640,20 @@
     {
       "id": "8",
       "title": "视频权益售卖平台",
-      "icon": "Folder",
+      "icon": "Film",
       "items": [
         {
           "id": "8_1",
           "title": "续赚网--值得信任终身的兼职赚钱大型平台",
           "href": "http://wap.xuzuan.cn/#/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/wap.xuzuan.cn",
           "enabled": true
         },
         {
           "id": "8_2",
           "title": "视权益-专注视频卡密回收",
           "href": "https://m.shiquanyi.cn/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/m.shiquanyi.cn",
           "enabled": true
         }
       ]
@@ -661,69 +661,69 @@
     {
       "id": "9",
       "title": "运营商",
-      "icon": "Folder",
+      "icon": "Sim",
       "items": [
         {
           "id": "9_1",
           "title": "权益百宝箱月包",
           "href": "https://qy.chinaunicom.cn/mobile-h5/2022/treasureChest.html",
-          "icon": "",
+          "icon": "https://icon.horse/icon/qy.chinaunicom.cn",
           "enabled": true
         },
         {
           "id": "9_2",
           "title": "会员兑",
           "href": "https://int3.icoolread.com/login?origin=fslt&wid=ZTqQImgytIvp+59jgI+4+ip1UqOvUoCzGdSHvofeTRc=",
-          "icon": "",
+          "icon": "https://icon.horse/icon/int3.icoolread.com",
           "enabled": true
         },
         {
           "id": "9_3",
           "title": "充值记录查询",
           "href": "https://www.xfeix.com/dh_log.html",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.xfeix.com",
           "enabled": true
         },
         {
           "id": "9_4",
           "title": "趣象科技会员N选一",
           "href": "https://www.xfeix.com/st",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.xfeix.com",
           "enabled": true
         },
         {
           "id": "9_5",
           "title": "登录中国电信数字人客服",
           "href": "https://szr.teleai.com.cn/#/pages/login/login?locale=&time=1791534772144",
-          "icon": "",
+          "icon": "https://icon.horse/icon/szr.teleai.com.cn",
           "enabled": true
         },
         {
           "id": "9_6",
           "title": "40元茶饮权益领取（N选一）",
           "href": "https://www.3fahudong.cn/qy/40ypnx4/Nx1.html?phone=18199370875&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyLmiYvmnLrlj7ciOiIxODE5OTM3MDg3NSIsInZhbCI6bnVsbCwiZXhwIjoxNzk0ODUxNzM4fQ.NGtt3hBDqFddejQ6qfyhmn9q98H9EY-ViPBwrfT1lYA&qy_pakage_id=3048259457433861",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.3fahudong.cn",
           "enabled": true
         },
         {
           "id": "9_7",
           "title": "转变羊毛综合平台",
           "href": "https://xjlt.zhuanbian.xyz:16666/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/xjlt.zhuanbian.xyz",
           "enabled": true
         },
         {
           "id": "9_8",
           "title": "转变羊毛综合平台",
           "href": "https://xjlt.zhuanbian.icu:16666/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/xjlt.zhuanbian.icu",
           "enabled": true
         },
         {
           "id": "9_9",
           "title": "余量面板",
           "href": "https://net.2t.hk/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/net.2t.hk",
           "enabled": true
         }
       ]
@@ -731,62 +731,62 @@
     {
       "id": "10",
       "title": "网址",
-      "icon": "Folder",
+      "icon": "Globe",
       "items": [
         {
           "id": "10_1",
           "title": "在 HiAnime.to 动漫网站上在线观看动漫，免费在线观看动漫",
           "href": "https://hianime.to/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/hianime.to",
           "enabled": true
         },
         {
           "id": "10_2",
           "title": "Epic游戏商城 | 下载畅玩 PC 平台游戏、模组、DLC 和更多 – Epic Games",
           "href": "https://store.epicgames.com/zh-CN",
-          "icon": "",
+          "icon": "https://icon.horse/icon/store.epicgames.com",
           "enabled": true
         },
         {
           "id": "10_3",
           "title": "吾爱破解 - 52pojie.cn",
           "href": "https://www.52pojie.cn/index.php",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.52pojie.cn",
           "enabled": true
         },
         {
           "id": "10_4",
           "title": "真红小站",
           "href": "https://www.shinnku.org/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.shinnku.org",
           "enabled": true
         },
         {
           "id": "10_5",
           "title": "插画、漫画、小说作品交流服务 [pixiv]",
           "href": "https://www.pixiv.net/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.pixiv.net",
           "enabled": true
         },
         {
           "id": "10_6",
           "title": "敢探号订单管理系统",
           "href": "https://91haoka.cn/gth/#/login",
-          "icon": "",
+          "icon": "https://icon.horse/icon/91haoka.cn",
           "enabled": true
         },
         {
           "id": "10_7",
           "title": "ニコニコ",
           "href": "https://www.nicovideo.jp/?cmnhd_ref=device%3Dpc%26site%3Dniconico%26pos%3Dheader_tvchan_icon%26page%3Dvideo_top",
-          "icon": "",
+          "icon": "https://icon.horse/icon/www.nicovideo.jp",
           "enabled": true
         },
         {
           "id": "10_8",
           "title": "Fansly - 开始与您的粉丝互动",
           "href": "https://fansly.com/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/fansly.com",
           "enabled": true
         }
       ]
@@ -794,7 +794,7 @@
     {
       "id": "11",
       "title": "🚀 节点推荐",
-      "icon": "Folder",
+      "icon": "Rocket",
       "items": [],
       "subCategories": [
         {
@@ -805,35 +805,35 @@
               "id": "11_sub1_1",
               "title": "TAG（速率优、稳定性优、纯净度优）",
               "href": "https://tagss.pro/#/auth/VyRurBpT",
-              "icon": "",
+              "icon": "https://icon.horse/icon/tagss.pro",
               "enabled": true
             },
             {
               "id": "11_sub1_2",
               "title": "灯塔（速率优、稳定性优、纯净度良）",
               "href": "https://dengta12.com/reg?ref=ElMmJV",
-              "icon": "",
+              "icon": "https://icon.horse/icon/dengta12.com",
               "enabled": true
             },
             {
               "id": "11_sub1_3",
               "title": "天机云（速率优、稳定性良、纯净度优）",
               "href": "https://panel.tianjiyun.org/?code=mhZ94rAs",
-              "icon": "",
+              "icon": "https://icon.horse/icon/panel.tianjiyun.org",
               "enabled": true
             },
             {
               "id": "11_sub1_4",
               "title": "PP（速率良、稳定性优、纯净度优）",
               "href": "https://peakpassvpn.com/dashboard/?ref",
-              "icon": "",
+              "icon": "https://icon.horse/icon/peakpassvpn.com",
               "enabled": true
             },
             {
               "id": "11_sub1_5",
               "title": "聚盟云（速率优、稳定性优、纯净度中）",
               "href": "https://jujiasu.com/register?code=",
-              "icon": "",
+              "icon": "https://icon.horse/icon/jujiasu.com",
               "enabled": true
             }
           ]
@@ -846,28 +846,28 @@
               "id": "11_sub2_1",
               "title": "Nvenix（速率优、稳定性良、纯净度中）",
               "href": "https://nvenix.top/#/register?cod",
-              "icon": "",
+              "icon": "https://icon.horse/icon/nvenix.top",
               "enabled": true
             },
             {
               "id": "11_sub2_2",
               "title": "Novo（速率良、稳定性良、纯净度中）",
               "href": "https://app.novonet.cc/signup?invite=",
-              "icon": "",
+              "icon": "https://icon.horse/icon/app.novonet.cc",
               "enabled": true
             },
             {
               "id": "11_sub2_3",
               "title": "TTCLOUD（速率优、稳定性良、纯净度中）",
               "href": "https://tt.tttizi.com/#/register?cod",
-              "icon": "",
+              "icon": "https://icon.horse/icon/tt.tttizi.com",
               "enabled": true
             },
             {
               "id": "11_sub2_4",
               "title": "Tapcloud（速率良、稳定性中、纯净度良）",
               "href": "https://tapcloud.sbs/web/#/login?co",
-              "icon": "",
+              "icon": "https://icon.horse/icon/tapcloud.sbs",
               "enabled": true
             }
           ]
@@ -880,14 +880,14 @@
               "id": "11_sub3_1",
               "title": "三元店（速率良、稳定性中、纯净度良）",
               "href": "https://sanyuandian.net/#/register?cod",
-              "icon": "",
+              "icon": "https://icon.horse/icon/sanyuandian.net",
               "enabled": true
             },
             {
               "id": "11_sub3_2",
               "title": "三毛机场（速率良、稳定性中、纯净度差）",
               "href": "https://gw-2.smjc2.com/#/register?cod",
-              "icon": "",
+              "icon": "https://icon.horse/icon/gw-2.smjc2.com",
               "enabled": true
             }
           ]
@@ -900,42 +900,42 @@
               "id": "11_sub4_1",
               "title": "白嫖机场",
               "href": "https://yes3.xn--mesv7f5toqlp.biz/console",
-              "icon": "",
+              "icon": "https://icon.horse/icon/yes3.xn--mesv7f5toqlp.biz",
               "enabled": true
             },
             {
               "id": "11_sub4_2",
               "title": "商店 - 良心云",
               "href": "https://xn--9kqz23b19z.com/#/shop",
-              "icon": "",
+              "icon": "https://icon.horse/icon/xn--9kqz23b19z.com",
               "enabled": true
             },
             {
               "id": "11_sub4_3",
               "title": "免费试用 | Devpn 得自由",
               "href": "https://devpn.com/free",
-              "icon": "",
+              "icon": "https://icon.horse/icon/devpn.com",
               "enabled": true
             },
             {
               "id": "11_sub4_4",
               "title": "一元机场",
               "href": "https://xn--4gq62f52gdss.com/#/login",
-              "icon": "",
+              "icon": "https://icon.horse/icon/xn--4gq62f52gdss.com",
               "enabled": true
             },
             {
               "id": "11_sub4_5",
               "title": "SakuraCat",
               "href": "https://sakura-cat3.com/login",
-              "icon": "",
+              "icon": "https://icon.horse/icon/sakura-cat3.com",
               "enabled": true
             },
             {
               "id": "11_sub4_6",
               "title": "DokiDokiWeb🔮 - 一个没什么人用的导航站",
               "href": "https://dokidokiweb.com/",
-              "icon": "",
+              "icon": "https://icon.horse/icon/dokidokiweb.com",
               "enabled": true
             },
             {
@@ -949,7 +949,7 @@
               "id": "11_sub4_8",
               "title": "Mitce",
               "href": "https://mitce.net/login",
-              "icon": "",
+              "icon": "https://icon.horse/icon/mitce.net",
               "enabled": true
             }
           ]
@@ -959,55 +959,55 @@
     {
       "id": "12",
       "title": "云服务器",
-      "icon": "Folder",
+      "icon": "Server",
       "items": [
         {
           "id": "12_1",
           "title": "云服务器管理控制台",
           "href": "https://ecs.console.aliyun.com/server/i-bp192glp0ibrr7f3v0lp/detail?regionId=cn-hangzhou#/",
-          "icon": "",
+          "icon": "https://icon.horse/icon/ecs.console.aliyun.com",
           "enabled": true
         },
         {
           "id": "12_2",
           "title": "服务器 - 轻量云 - 控制台",
           "href": "https://console.cloud.tencent.com/lighthouse/instance/detail?searchParams=rid%3D8&rid=8&id=lhins-b3aun690&tab=file&action=DescribeInstanceLogin",
-          "icon": "",
+          "icon": "https://icon.horse/icon/console.cloud.tencent.com",
           "enabled": true
         },
         {
           "id": "12_3",
           "title": "香港轻量云 2H2G - 产品配置 | 安逸云",
           "href": "https://idc.61nb.cn/cart?action=configureproduct&pid=1519",
-          "icon": "",
+          "icon": "https://icon.horse/icon/idc.61nb.cn",
           "enabled": true
         },
         {
           "id": "12_4",
           "title": "wnlen/clash-for-linux: 🐧 一个更完整、更优雅的 Linux Clash / Mihomo 代理运行平台",
           "href": "https://github.com/wnlen/clash-for-linux",
-          "icon": "",
+          "icon": "https://icon.horse/icon/github.com",
           "enabled": true
         },
         {
           "id": "12_5",
           "title": "灵启云服务器",
           "href": "https://idc.0qpz.com/activity-detail.html?id=1",
-          "icon": "",
+          "icon": "https://icon.horse/icon/idc.0qpz.com",
           "enabled": true
         },
         {
           "id": "12_6",
           "title": "Altare",
           "href": "https://console.altare.gg/server/cd8099f0-0751-4f92-9ac0-13da983af6f4",
-          "icon": "",
+          "icon": "https://icon.horse/icon/console.altare.gg",
           "enabled": true
         },
         {
           "id": "12_7",
           "title": "帐户主页 | Renhanxu20060727@gmail.com&#39;s Account | Cloudflare",
           "href": "https://dash.cloudflare.com/eead0457effbe8b76281b8ad63ef4d9c/home",
-          "icon": "",
+          "icon": "https://icon.horse/icon/dash.cloudflare.com",
           "enabled": true
         }
       ]
@@ -1015,20 +1015,20 @@
     {
       "id": "13",
       "title": "项目",
-      "icon": "Folder",
+      "icon": "FolderKanban",
       "items": [
         {
           "id": "13_1",
           "title": "基于深度学习的中医舌象分类算法研究 - 中国知网",
           "href": "https://kns.cnki.net/kcms2/article/abstract?v=s7Ax9qbH24nYN6AyFqIbG_ATSqiJRwwk7JvPex5Fwl6SkMuVTFhK6tnQGS68bH5ML02rBvkizRUt0lkAJZMAOg3DNIb5p2m0l_f2WJxmSX-UpEpMPm8rbKrRR-T6LvgXw5fQ25OTJU975Z3nGR7HSuYM5W87aAkC_6I-sVkCsPcObfxZQdrmtTQ0TJwwE7X6",
-          "icon": "",
+          "icon": "https://icon.horse/icon/kns.cnki.net",
           "enabled": true
         },
         {
           "id": "13_2",
           "title": "中医舌象的高光谱特征提取与参数分类研究 - 中国知网",
           "href": "https://kns.cnki.net/kcms2/article/abstract?v=s7Ax9qbH24mh-ELy6jDaG3lTfJO4cy3wHM-dvoqSlgowDQ25wTmFKe0kKeBU6juVVGM6j4S7KG2SWAanxf1HevdH6oAiUgXZH4jrmhz3HgTeG6FfJRronlf-1u3fgJOFC3R8UefWdkaxMcD9JK_UcfZGBI6t9Bw3ufc_XmdU-ofnGPw69_7ssg==",
-          "icon": "",
+          "icon": "https://icon.horse/icon/kns.cnki.net",
           "enabled": true
         }
       ]
