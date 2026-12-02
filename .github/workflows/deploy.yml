@@ -25,6 +25,13 @@ jobs:
         with:
           node-version: '22'
           cache: 'pnpm'
+      - name: 同步数据仓库到应用打包数据（首页数据源，防双源漂移）
+        run: |
+          curl -sSL -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github.v3.raw" \
+            "https://api.github.com/repos/renhanxu/navsphere-data/contents/src/navsphere/content/navigation.json" \
+            -o src/navsphere/content/navigation.json
+          node -e "const d=require('./src/navsphere/content/navigation.json'); console.log('同步后分类数:', d.navigationItems.length)"
       - name: 安装依赖
         run: pnpm install --frozen-lockfile
       - name: 构建
