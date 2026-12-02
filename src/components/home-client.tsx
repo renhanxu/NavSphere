@@ -12,7 +12,7 @@ export function HomeClient() {
 
   useEffect(() => {
     let cancelled = false
-    fetch('/api/home/navigation')
+    fetch('/api/navigation')
       .then(res => res.json())
       .then(raw => {
         if (cancelled) return
