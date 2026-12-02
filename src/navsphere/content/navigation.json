@@ -798,6 +798,7 @@
       "items": [],
       "subCategories": [
         {
+          "id": "11_sub1",
           "title": "🚀 T0级",
           "items": [
             {
@@ -838,6 +839,7 @@
           ]
         },
         {
+          "id": "11_sub2",
           "title": "🚀 T1级",
           "items": [
             {
@@ -871,6 +873,7 @@
           ]
         },
         {
+          "id": "11_sub3",
           "title": "🚀 T2级",
           "items": [
             {
@@ -890,6 +893,7 @@
           ]
         },
         {
+          "id": "11_sub4",
           "title": "自用",
           "items": [
             {
