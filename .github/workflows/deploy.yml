@@ -27,9 +27,11 @@ jobs:
           cache: 'pnpm'
       - name: 安装依赖
         run: pnpm install --frozen-lockfile
+      - name: 安装 @cloudflare/next-on-pages
+        run: pnpm add -D @cloudflare/next-on-pages@latest --ignore-workspace-root-check
       - name: 构建
         run: pnpm build
-      - name: 部署到 Cloudflare Pages（排除 webpack 缓存，避开 25MiB 单文件上限）
-        run: |
-          rm -rf .next/cache
-          npx wrangler pages deploy .next --project-name navsphere-renhanxu --branch main --commit-dirty=true
+      - name: 转换为 Cloudflare Pages 格式
+        run: npx @cloudflare/next-on-pages
+      - name: 部署到 Cloudflare Pages
+        run: npx wrangler pages deploy dist --project-name navsphere-renhanxu --branch main --commit-dirty=true
