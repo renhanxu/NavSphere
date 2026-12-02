@@ -32,6 +32,6 @@ jobs:
       - name: 构建
         run: pnpm build
       - name: 转换为 Cloudflare Pages 格式
-        run: npx @cloudflare/next-on-pages
+        run: pnpm exec @cloudflare/next-on-pages
       - name: 部署到 Cloudflare Pages
-        run: npx wrangler pages deploy dist --project-name navsphere-renhanxu --branch main --commit-dirty=true
+        run: npx wrangler pages deploy .vercel/output/static --project-name navsphere-renhanxu --branch main --commit-dirty=true
