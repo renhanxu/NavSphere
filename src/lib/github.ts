@@ -7,17 +7,26 @@ export async function getFileContent(path: string) {
   const branch = process.env.GITHUB_BRANCH || 'main'
 
   try {
-    const session = await auth()
-    const token = session?.user?.accessToken
+    // 鉴权优先级：专用 PAT（GITHUB_PAT，限流 5000/h，匿名访客也可靠）→ 登录态 token → 匿名
+    // 修复：访客（未登录）原来完全无 token，公开仓库也易撞 GitHub 匿名 60/h 限流，
+    // 命中后静默返回空数据，导致「其他设备看不到新增内容」。
+    const pat = process.env.GITHUB_PAT || ''
+    let token = ''
+    if (pat) {
+      token = pat
+    } else {
+      const session = await auth()
+      token = session?.user?.accessToken || ''
+    }
 
     const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${path}?ref=${branch}`
-    const response = await fetch(apiUrl, {
-      headers: {
-        Accept: 'application/vnd.github.v3.raw',
-        Authorization: token ? `token ${token}` : '',
-        'User-Agent': 'NavSphere',
-      },
-    })
+    const headers: Record<string, string> = {
+      Accept: 'application/vnd.github.v3.raw',
+      'User-Agent': 'NavSphere',
+    }
+    if (token) headers.Authorization = `token ${token}`
+
+    const response = await fetch(apiUrl, { headers })
 
     if (response.status === 404) {
       console.log(`File not found: ${path}, returning default data`)
