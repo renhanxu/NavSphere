@@ -1,4 +1,4 @@
-import { VideoContent } from '@/components/video-content'
+import { VideosClient } from '@/components/videos-client'
 import { Metadata } from 'next/types'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { Container } from '@/components/ui/container'
@@ -24,11 +24,9 @@ export function generateMetadata(): Metadata {
 }
 
 export default function VideosPage() {
-    const { navigationData, siteData } = getData()
-
     return (
         <Container>
-            <VideoContent navigationData={navigationData} siteData={siteData} />
+            <VideosClient />
             <ScrollToTop />
         </Container>
     )

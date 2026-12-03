@@ -10,10 +10,11 @@ const VIDEOS_FILE_PATH = 'src/navsphere/content/videos.json'
 export async function GET() {
     try {
         const data = await getFileContent(VIDEOS_FILE_PATH)
-        return NextResponse.json(data)
+        return NextResponse.json({ ...data, ok: true })
     } catch (error) {
         console.error('Failed to fetch videos data:', error)
         return NextResponse.json({
+            ok: false,
             navigationItems: []
         })
     }
